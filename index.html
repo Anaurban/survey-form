@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+ <html lang="en">
+  <head>
+   <title>Skincare Routine Survey</title>
+   <meta charset="utf-8">
+   <link rel="stylesheet" href="style.css">
+   </head>
+   <body>
+    <h1 id="title">Daily Skincare Routine Survey Form</h1>
+    <p id="description">Thank you for taking the time to share your routine with us.</p>
+
+  <form id="survey-form">
+
+   <fieldset>
+     <label id="name-label" for="name">Name
+    </label>
+     <input id="name" type="text" required placeholder="Enter your Name">
+    </fieldset>
+    <fieldset>
+     <label id="email-label" for="email">Email</label>
+     <input id="email" type="email" required placeholder="Enter your Email"/>
+    </fieldset>
+    <fieldset>
+     <label id="number-label" for="number">Age (optional):</label>
+     <input id="number" type="number"
+     min="15" max="100" placeholder="Age">
+     </fieldset>
+     <fieldset>
+      <label> What type of skin do you have?</label>
+      <select id="dropdown">
+        <option value="">(select one)</option>
+        <option value="1">Normal</option>
+        <option value="2">Dry</option>
+        <option value="3">Oily</option>
+        <option value="4">Combination</option>
+        <option value="5">Sensitive</option>
+      </select>
+     </fieldset>
+     
+     <fieldset>
+     <legend>How likely are you to recommend our survey to a friend?</legend>
+     <label for="recommend-yes">
+     <input type="radio" name="recommend" value="yes">Definitely
+     </label>
+
+     <label for="recommend-maybe">
+     <input type="radio" name="recommend" value="maybe">Maybe
+     </label>
+
+     <input id="recommend-no" type="radio" name="recommend" value="no">No</label>
+     </fieldset>
+     <fieldset>
+      <label>Which skincare products do you normally use? (Check all that apply)</label>
+      <label>
+      <input type="checkbox" name="products" value="cleanser">Cleanser</label>
+      <label>
+      <input type="checkbox" name="products" value="toner">Toner</label>
+      <label>
+      <input type="checkbox" name="products" value="serum">Serum</label>
+      <label>
+      <input type="checkbox" name="products" value="moisturizer">Moisturizer</label>
+      <label>
+      <input type="checkbox" name="products" value="sunscreen">Sunscreen</label>
+     </fieldset>
+     <fieldset>
+      <label for="comments">Any comments or suggestions?</label>
+      <textarea id="comments" name="comments" rows="5" cols="40" placeholder="Enter your comment here..."></textarea>
+     </fieldset>
+     <button id="submit" type="submit">Submit</button>
+    </form>
+
+   </body>
+ </html>
